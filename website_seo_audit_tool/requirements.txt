@@ -1,0 +1,7 @@
+streamlit>=1.36
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+pandas>=2.1
+scikit-learn>=1.4
+openpyxl>=3.1
